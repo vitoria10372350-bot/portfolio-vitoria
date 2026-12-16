@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitória | Portfólio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Brilho (estrela de 4 pontas) reutilizado em vários lugares -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <symbol id="brilho" viewBox="0 0 24 24">
+            <path d="M12 0C12.9 8 16 11.1 24 12C16 12.9 12.9 16 12 24C11.1 16 8 12.9 0 12C8 11.1 11.1 8 12 0Z" />
+        </symbol>
+    </svg>
+
+    <header class="topo">
+        <nav aria-label="Navegação principal">
+            <a href="#inicio" class="logo" aria-label="Início">
+                <svg viewBox="0 0 100 84" fill="none" stroke="currentColor" stroke-width="1.6"
+                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M52 40C44 20 22 4 4 6C2 22 14 36 36 42C46 44 50 42 52 40Z" />
+                    <path d="M52 40C60 28 78 18 96 14C92 30 80 40 62 44C56 45 53 43 52 40Z" />
+                    <path d="M50 46C38 46 22 50 20 62C18 74 32 80 40 74C48 68 50 56 50 46Z" />
+                    <path d="M52 46C58 54 60 64 56 72" />
+                </svg>
+            </a>
+
+            <ul>
+                <li><a href="#inicio" aria-current="page">Início</a></li>
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+
+        <!-- Curvas decorativas -->
+        <svg class="hero-curvas" viewBox="0 0 1672 624" preserveAspectRatio="xMidYMid slice"
+             fill="none" aria-hidden="true">
+            <path d="M0 165C70 105 170 70 310 52C390 42 440 22 490 0" />
+            <path d="M130 92C210 62 290 52 390 50" />
+            <path d="M1330 180C1470 172 1570 130 1672 98" />
+            <path d="M1450 140C1530 130 1610 110 1672 112" />
+            <path d="M1672 370C1610 395 1590 450 1568 520C1548 580 1480 612 1380 624" />
+            <path d="M1672 410C1630 430 1610 480 1590 540C1575 590 1530 615 1470 624" />
+            <path d="M0 468C130 505 230 570 370 624" />
+            <path d="M0 540C110 520 210 535 300 585C330 602 350 614 390 624" />
+        </svg>
+
+        <svg class="brilho brilho-topo" aria-hidden="true"><use href="#brilho" /></svg>
+        <svg class="brilho brilho-lateral" aria-hidden="true"><use href="#brilho" /></svg>
+
+        <div class="hero-conteudo">
+            <h1>Oie, eu sou Vitória!</h1>
+            <p id="saudacao" class="saudacao"></p>
+            <p class="lema">Transformando ideias em experiências digitais.</p>
+
+            <div class="foto">
+                <img src="imagens/perfil.jpg" alt="Foto de perfil de Vitória">
+                <svg class="brilho b1" aria-hidden="true"><use href="#brilho" /></svg>
+                <svg class="brilho b2" aria-hidden="true"><use href="#brilho" /></svg>
+                <svg class="brilho b3" aria-hidden="true"><use href="#brilho" /></svg>
+                <svg class="brilho b4" aria-hidden="true"><use href="#brilho" /></svg>
+            </div>
+
+            <button id="tema-btn" type="button" aria-pressed="false">Mudar tema</button>
+
+            <a href="#sobre" class="seta-link">
+                Conheça meu trabalho
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 9l7 7 7-7" />
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <main class="conteudo">
+
+        <section id="sobre">
+            <h2 class="titulo"><i aria-hidden="true">✦</i>Sobre mim<i aria-hidden="true">✦</i></h2>
+            <p>
+                Sou estudante de Informática e tenho interesse
+                pela área de tecnologia e desenvolvimento web.
+                Estou sempre buscando aprender coisas novas
+                e desenvolver minhas habilidades.
+            </p>
+        </section>
+
+        <section id="habilidades">
+            <h2 class="titulo"><i aria-hidden="true">✦</i>Minhas habilidades<i aria-hidden="true">✦</i></h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Lógica de programação</li>
+                <li>Desenvolvimento web</li>
+            </ul>
+        </section>
+
+        <section id="projetos">
+            <h2 class="titulo"><i aria-hidden="true">✦</i>Meus projetos<i aria-hidden="true">✦</i></h2>
+
+         <div class="projetos-container">
+
+    <article class="projeto">
+        <a href="./projetos/meuprojeto/index.html" target="_blank">
+            <img src="imagens/mangas.png" alt="Projeto sobre mangás" loading="lazy">
+            <h3>Mangás favoritos</h3>
+            <p>
+                Um projeto dedicado aos meus mangás
+                favoritos e ao universo da leitura.
+            </p>
+        </a>
+    </article>
+
+    <article class="projeto">
+        <a href="./projetos/modelo/index.html" target="_blank">
+            <img src="imagens/modelo.png" alt="Modelo de sequência de cores" loading="lazy">
+            <h3>Modelo de sequência de cores</h3>
+            <p>
+                Um modelo simples envolvendo sequências
+                de cores e conceitos de porcentagem.
+            </p>
+        </a>
+    </article>
+
+    <article class="projeto">
+        <a href="./projetos/PROVA/index.html" target="_blank">
+            <img src="imagens/prova.png" alt="Atividade sobre erros" loading="lazy">
+            <h3>Identificação de erros</h3>
+            <p>
+                Uma atividade sobre erros em tecnologia,
+                com exemplos como o erro 501.
+            </p>
+        </a>
+    </article>
+
+</div>
+
+        <section id="contato">
+            <h2 class="titulo"><i aria-hidden="true">✦</i>Vamos conversar?<i aria-hidden="true">✦</i></h2>
+            <p>Gostou dos meus projetos? Entre em contato!</p>
+            <p class="email">
+                E-mail:
+                <a href="mailto:vitoria.10372350@aluno.mg.gov.br">vitoria.10372350@aluno.mg.gov.br</a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Vitória. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
